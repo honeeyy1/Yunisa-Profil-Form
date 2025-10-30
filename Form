@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form Pemesanan Makanan</title>
+
+  <!-- Hubungkan ke file CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="order-container">
+    <h2>Form Pemesanan Makanan</h2>
+    <form>
+      <label for="nama">Nama Pemesan</label>
+      <input type="text" id="nama" name="nama" placeholder="Masukkan nama kamu" required>
+
+      <label for="menu">Pilih Menu</label>
+      <select id="menu" name="menu" required>
+        <option value="">-- Pilih Menu --</option>
+        <option value="nasi-goreng">Nasi Goreng Spesial</option>
+        <option value="mie-ayam">Mie Ayam Bakso</option>
+        <option value="sate-ayam">Sate Ayam</option>
+        <option value="es-teh">Es Teh Manis</option>
+      </select>
+
+      <label for="jumlah">Jumlah Pesanan</label>
+      <input type="number" id="jumlah" name="jumlah" min="1" placeholder="Jumlah porsi" required>
+
+      <label for="alamat">Alamat Pengantaran</label>
+      <textarea id="alamat" name="alamat" rows="3" placeholder="Tulis alamat lengkap" required></textarea>
+
+      <label for="catatan">Catatan Tambahan</label>
+      <textarea id="catatan" name="catatan" rows="2" placeholder="(Opsional) Tanpa pedas, tambah sambal, dll."></textarea>
+
+      <button type="submit">Kirim Pesanan</button>
+    </form>
+  </div>
+</body>
+</html>
+
+
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #f9d423, #ff4e50);
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.order-container {
+  background: #fff;
+  padding: 30px;
+  border-radius: 20px;
+  width: 380px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+h2 {
+  text-align: center;
+  color: #ff4e50;
+  margin-bottom: 25px;
+}
+
+label {
+  font-weight: 600;
+  color: #333;
+  display: block;
+  margin-bottom: 5px;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+input:focus, select:focus, textarea:focus {
+  outline: none;
+  border-color: #ff4e50;
+  box-shadow: 0 0 5px rgba(255, 78, 80, 0.4);
+}
+
+button {
+  width: 100%;
+  background: #ff4e50;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #e33b3c;
+}
+
+@media (max-width: 400px) {
+  .order-container {
+    width: 90%;
+    padding: 20px;
+  }
+}
